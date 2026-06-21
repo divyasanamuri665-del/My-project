@@ -1,5 +1,5 @@
 # Use official Java runtime as base image
-FROM openjdk:11-jre-slim
+FROM eclipse-temurin:11-jre-jammy
 
 # Set working directory
 WORKDIR /app
